@@ -220,9 +220,10 @@ function showResult() {
 }
 
 $("share").addEventListener("click", () => {
-  const lines = results.map((r, i) =>
-    r.traits ? `Q${i + 1} : je te trouve ${r.traits.join(", ")}`
-             : `Q${i + 1} : ${r.ok ? "✅" : "❌"}`);
+  const lines = results.map((r, i) => {
+    const answer = r.traits ? `👉 Je te trouve : ${r.traits.join(", ")}` : r.ok ? "✅" : "❌";
+    return `Q${i + 1}. ${QUESTIONS[i].q}\n${answer}\n`;
+  });
   const message = [
     "Heureux jour d’anniv à toi R’noi 🎉🖤💜 J’ai participé à ton quiz !",
     `📊 Score : ${score()}/${MAX}`,
