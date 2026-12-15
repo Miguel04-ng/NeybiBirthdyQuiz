@@ -27,7 +27,7 @@ const QUESTIONS = [
   { q: "Que signifie « wesh » dans le langage de Neybi ?",
     a: ["Non", "Oui", "Peut-être", "Bonjour"], correct: 1 },
   { q: "Si tu devais décrire Neybi à quelqu’un qui ne l’a jamais rencontré, quels traits de caractère lui attribuerais-tu ?",
-    a: ["Agité", "Introverti", "Extraverti", "Nuisible"], opinion: true },
+    a: ["Calme", "Introverti", "Extraverti", "Nuisible", "Mystérieux", "Imprévisible"], opinion: true },
   { q: "Quelle est la langue préférée de Neybi ?",
     a: ["Français", "Espagnol", "Anglais", "Portugais"], correct: 2 },
   { q: "Quel est le style musical préféré de Neybi ?",
@@ -63,7 +63,7 @@ const APPRECIATIONS = [
 
 const WHATSAPP = "237695033343";
 const MAX = QUESTIONS.filter(q => !q.opinion).length;
-const LETTERS = "ABCD";
+const LETTERS = "ABCDEF";
 
 const $ = id => document.getElementById(id);
 const stage = $("stage"), form = $("answers"), feedback = $("feedback");
